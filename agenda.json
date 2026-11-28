@@ -16820,7 +16820,10 @@
   "legenda": "Cliente perguntou o preço e sumiu? A resposta pode ter parado a conversa.\n1. Manda o preço já perguntando o endereço.\n2. Indeciso? Sugere a mais pedida do dia.\n3. Antes de fechar, repete sabor, endereço e pagamento.\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #whatsapp",
   "tema": "3 respostas de WhatsApp que fecham pedido mais rápido",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17946927708162872",
+  "publicar_tentado": "2026-11-28T23:02:13.125Z"
  },
  {
   "id": "ND20-21h30-story",
