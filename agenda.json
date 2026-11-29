@@ -16908,7 +16908,10 @@
   "legenda": "Domingo à noite ninguém quer ligar o fogão\nA família junta, cada um quer um sabor e a pizza resolve a mesa inteira\nPor isso domingo é dia de aparecer no Instagram cedo, antes da fome bater\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #domingo",
   "tema": "Por que domingo é o dia da pizza",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17947042737162872",
+  "publicar_tentado": "2026-11-29T14:03:13.902Z"
  },
  {
   "id": "ND21-14h30-story",
