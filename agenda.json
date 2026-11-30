@@ -17044,7 +17044,9 @@
   ],
   "legenda": "(story de venda, sem legenda)",
   "lote": "nov-30dias",
-  "arte": "s01"
+  "arte": "s01",
+  "container": "17947123683162872",
+  "publicar_tentado": "2026-11-30T00:32:28.643Z"
  },
  {
   "id": "ND22-09h30-story",
