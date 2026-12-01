@@ -17363,7 +17363,10 @@
   "legenda": "Promoção que não vende nem sempre é problema de preço\nSem foto da pizza, sem preço e sem dizer como pedir, o cliente passa reto\nConfere se o seu post de hoje tem os 3\nComenta POSTS que eu te respondo com o link\n#pizzaria #donodepizzaria #pizza #promocao",
   "tema": "3 erros no post de promoção",
   "cta": "comenta",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17947494120162872",
+  "publicar_tentado": "2026-12-01T23:03:40.726Z"
  },
  {
   "id": "ND23-21h30-story",
