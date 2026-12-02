@@ -17551,7 +17551,10 @@
   "legenda": "Todo dono já ouviu um \"nossa, tá caro\"\nO cliente não vê a muçarela, o gás, a embalagem, o motoboy e a massa aberta desde a tarde\nEm vez de baixar o preço, mostra o capricho nos posts\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #vidadedono",
   "tema": "\"Tá caro\", o que o dono ouve e o que tem por trás do preço",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17947685955162872",
+  "publicar_tentado": "2026-12-02T23:02:12.992Z"
  },
  {
   "id": "ND24-21h30-story",
