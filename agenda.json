@@ -17451,7 +17451,10 @@
   "legenda": "Você parou pra ver o queijo puxando, né?\nO cliente faz igual: rola o dedo o dia todo e só para no que dá fome\nFoto da pizza, preço e WhatsApp. O resto é enfeite\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #fotodepizza",
   "tema": "O cliente rola o dedo o dia inteiro, seu post precisa parar ele",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17947608324162872",
+  "publicar_tentado": "2026-12-02T14:02:17.965Z"
  },
  {
   "id": "ND24-14h30-story",
