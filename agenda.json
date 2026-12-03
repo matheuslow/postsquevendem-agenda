@@ -17632,7 +17632,10 @@
   "legenda": "R$ 59,90 ou R$ 60? Briga antiga de cardápio\nNa minha opinião os dois servem: 9,90 combina com promoção, redondo passa capricho e facilita o troco\nO que atrapalha é mudar todo mês. Escolhe um e mantém\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #precodepizza",
   "tema": "Preço terminado em 9,90 ou redondo?",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17947800420162872",
+  "publicar_tentado": "2026-12-03T14:02:23.803Z"
  },
  {
   "id": "ND25-14h30-story",
