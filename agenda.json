@@ -17813,7 +17813,10 @@
   "legenda": "Sexta pede 3 posts, cada um num horário\n11h o sabor do dia com foto, 17h o combo da noite com preço, 20h o lembrete de que ainda dá tempo\nSalva pra usar toda sexta\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #sextou",
   "tema": "Sexta, o que postar às 11h, 17h e 20h",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17947982160162872",
+  "publicar_tentado": "2026-12-04T14:02:18.672Z"
  },
  {
   "id": "ND26-14h30-story",
