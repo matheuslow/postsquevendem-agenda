@@ -18101,7 +18101,10 @@
   "legenda": "Último post de 3 semanas atrás? O cliente acha que fechou\nDo lado esquerdo o post feito na correria, do direito o post pronto com a marca\nNão é sobre ficar bonito, é sobre aparecer todo dia\nComenta POSTS que eu te respondo com o link\n#pizzaria #donodepizzaria #pizza #instagramdapizzaria",
   "tema": "Antes e depois do feed",
   "cta": "comenta",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17948235558162872",
+  "publicar_tentado": "2026-12-05T23:03:14.907Z"
  },
  {
   "id": "ND27-21h30-story",
