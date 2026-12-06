@@ -18168,7 +18168,10 @@
   "legenda": "16h, ninguém vê, mas a pizza de domingo começa aqui\nMassa aberta na mão, molho, queijo, forno no ponto antes do primeiro pedido\nMostra esse bastidor no seu Instagram, cliente gosta de ver\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #bastidores",
   "tema": "Massa aberta na mão desde as 16h (bastidor)",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17948353674162872",
+  "publicar_tentado": "2026-12-06T14:02:23.887Z"
  },
  {
   "id": "ND28-14h30-story",
