@@ -18275,7 +18275,10 @@
   "legenda": "Cliente elogiou no WhatsApp? É ali que você pede\nEm vez de pedir avaliação, pergunta: posso postar o que você falou?\nCom permissão, o print vira post\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #depoimento",
   "tema": "Como pedir depoimento pro cliente sem constranger",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17948420403162872",
+  "publicar_tentado": "2026-12-06T23:02:22.658Z"
  },
  {
   "id": "ND28-21h30-story",
