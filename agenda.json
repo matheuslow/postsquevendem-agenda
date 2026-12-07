@@ -18349,7 +18349,10 @@
   "legenda": "Segunda parada? Um post de manhã já ajuda\nPromoção fixa, toda segunda, com foto e preço. Repete toda semana até virar hábito do bairro\nExemplo: grande pelo preço da média, só na segunda\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #segundafeira",
   "tema": "Segunda, 1 post que traz pedido na segunda",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17948530230162872",
+  "publicar_tentado": "2026-12-07T14:02:51.397Z"
  },
  {
   "id": "ND29-14h30-story",
