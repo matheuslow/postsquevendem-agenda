@@ -18455,7 +18455,10 @@
   "legenda": "Quer ver os posts com a sua marca antes de decidir?\nNo teste grátis você digita o @ da pizzaria e vê os posts com a sua logo\nTeste grátis no link da bio\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #testegratis",
   "tema": "Teste grátis, digita o @ da pizzaria e vê os posts com a sua marca",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17948598195162872",
+  "publicar_tentado": "2026-12-07T23:02:18.921Z"
  },
  {
   "id": "ND29-21h30-story",
