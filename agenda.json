@@ -18529,7 +18529,10 @@
   "legenda": "30 dias postando todo dia muda uma coisa antes de tudo\nVocê para de pensar no que postar no meio do rush\nE o perfil passa a parecer aberto todo dia, porque está\nPosts prontos com a sua marca, link na bio\n#pizzaria #donodepizzaria #pizza #vidadedono",
   "tema": "30 dias postando todo dia, o que muda",
   "cta": "bio",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17948719620162872",
+  "publicar_tentado": "2026-12-08T14:03:24.403Z"
  },
  {
   "id": "ND30-14h30-story",
