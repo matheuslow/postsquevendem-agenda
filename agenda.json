@@ -18629,7 +18629,10 @@
   "legenda": "Amanhã 18h você vai estar no forno. E o post?\nPõe a logo hoje e o post de amanhã já fica pronto\nVocê cuida da pizza, o post já vem feito\nComenta POSTS que eu te respondo com o link\n#pizzaria #donodepizzaria #pizza #postsprontos",
   "tema": "Comece hoje, o post de amanhã já tá pronto",
   "cta": "comenta",
-  "lote": "nov-30dias"
+  "lote": "nov-30dias",
+  "trial": false,
+  "container": "17948791191162872",
+  "publicar_tentado": "2026-12-08T23:03:10.987Z"
  },
  {
   "id": "ND30-21h30-story",
